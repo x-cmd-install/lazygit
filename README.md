@@ -37,22 +37,22 @@ Total: **489,014** lines of code across **2309** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 84,143 · **Forks**: 3,224 · **Open issues**: 2,780 · **Contributors**: 357
+- **Stars**: 84,162 · **Forks**: 3,228 · **Open issues**: 2,781 · **Contributors**: 357
 
 ## Totals (cumulative)
 
-- **Releases**: 192 · **Merged PRs**: 2161 · **Open PRs**: 196 · **Closed issues**: 1892 · **Open issues**: 888 · **Commits**: 8879
+- **Releases**: 192 · **Merged PRs**: 2161 · **Open PRs**: 197 · **Closed issues**: 1892 · **Open issues**: 889 · **Commits**: 8879
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 28 | 17 | 7 | 18 | 168 |
-| last60d | 2026-09-29 | 4 | 61 | 29 | 17 | 33 | 287 |
-| 90d | 2026-08-30 | 6 | 106 | 41 | 28 | 46 | 471 |
-| last180d | 2026-06-01 | 11 | 229 | 73 | 61 | 104 | 1067 |
-| 360d | 2025-12-03 | 20 | 401 | 138 | 170 | 207 | 1427 |
-| last720d | 2024-12-08 | 38 | 734 | 165 | 405 | 360 | 2988 |
+| 30d | 2026-10-30 | 1 | 27 | 17 | 7 | 19 | 121 |
+| last60d | 2026-09-30 | 4 | 60 | 28 | 17 | 34 | 268 |
+| 90d | 2026-08-31 | 6 | 105 | 42 | 28 | 47 | 440 |
+| last180d | 2026-06-02 | 11 | 228 | 74 | 61 | 105 | 1054 |
+| 360d | 2025-12-04 | 20 | 401 | 139 | 170 | 208 | 1420 |
+| last720d | 2024-12-09 | 38 | 734 | 166 | 405 | 361 | 2986 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for lazygit lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:25:03Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:44:50Z._
