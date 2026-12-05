@@ -14,12 +14,12 @@ x install lazygit
 
 ## Code insight
 
-Total: **496,521** lines of code across **2369** files in the top 5 languages.
+Total: **497,704** lines of code across **2389** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 472,753 | 59,489 | 55,497 | 2283 |
-| Json | 14,537 | 0 | 0 | 13 |
+| Go | 473,930 | 59,529 | 55,658 | 2303 |
+| Json | 14,543 | 0 | 0 | 13 |
 | AssemblyGAS | 6,516 | 362 | 1,723 | 40 |
 | Sh | 1,880 | 322 | 240 | 28 |
 | Makefile | 192 | 11 | 58 | 5 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.67.0` (2026-12-02)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 84,281 · **Forks**: 3,244 · **Open issues**: 2,784 · **Contributors**: 358
+- **Stars**: 84,323 · **Forks**: 3,253 · **Open issues**: 2,784 · **Contributors**: 358
 
 ## Totals (cumulative)
 
-- **Releases**: 193 · **Merged PRs**: 2192 · **Open PRs**: 185 · **Closed issues**: 1912 · **Open issues**: 872 · **Commits**: 9076
+- **Releases**: 193 · **Merged PRs**: 2195 · **Open PRs**: 184 · **Closed issues**: 1914 · **Open issues**: 870 · **Commits**: 9103
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 2 | 52 | 7 | 11 | 15 | 284 |
-| last60d | 2026-10-05 | 5 | 84 | 15 | 26 | 27 | 434 |
-| 90d | 2026-09-05 | 7 | 130 | 28 | 38 | 38 | 606 |
-| last180d | 2026-06-07 | 11 | 256 | 62 | 69 | 93 | 1220 |
-| 360d | 2025-12-09 | 20 | 426 | 124 | 177 | 194 | 1586 |
-| last720d | 2024-12-14 | 39 | 762 | 154 | 415 | 346 | 3183 |
+| 30d | 2026-11-05 | 2 | 55 | 8 | 11 | 14 | 308 |
+| last60d | 2026-10-06 | 4 | 87 | 15 | 26 | 26 | 458 |
+| 90d | 2026-09-06 | 6 | 133 | 29 | 34 | 38 | 630 |
+| last180d | 2026-06-08 | 11 | 259 | 63 | 68 | 90 | 1244 |
+| 360d | 2025-12-10 | 20 | 429 | 123 | 174 | 191 | 1610 |
+| last720d | 2024-12-15 | 39 | 764 | 154 | 415 | 346 | 3210 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for lazygit lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:41:24Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:49:47Z._
