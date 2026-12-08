@@ -14,11 +14,11 @@ x install lazygit
 
 ## Code insight
 
-Total: **497,708** lines of code across **2389** files in the top 5 languages.
+Total: **497,714** lines of code across **2389** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 473,934 | 59,529 | 55,658 | 2303 |
+| Go | 473,940 | 59,531 | 55,659 | 2303 |
 | Json | 14,543 | 0 | 0 | 13 |
 | AssemblyGAS | 6,516 | 362 | 1,723 | 40 |
 | Sh | 1,880 | 322 | 240 | 28 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.67.0` (2026-12-02)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-07
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 84,354 · **Forks**: 3,255 · **Open issues**: 2,786 · **Contributors**: 358
+- **Stars**: 84,402 · **Forks**: 3,256 · **Open issues**: 2,787 · **Contributors**: 358
 
 ## Totals (cumulative)
 
-- **Releases**: 193 · **Merged PRs**: 2196 · **Open PRs**: 184 · **Closed issues**: 1914 · **Open issues**: 872 · **Commits**: 9107
+- **Releases**: 193 · **Merged PRs**: 2197 · **Open PRs**: 185 · **Closed issues**: 1916 · **Open issues**: 871 · **Commits**: 9110
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 2 | 55 | 8 | 11 | 16 | 0 |
-| last60d | 2026-10-07 | 4 | 86 | 14 | 24 | 28 | 0 |
-| 90d | 2026-09-07 | 6 | 132 | 29 | 34 | 39 | 0 |
-| last180d | 2026-06-09 | 11 | 260 | 63 | 68 | 92 | 0 |
-| 360d | 2025-12-11 | 20 | 429 | 123 | 172 | 193 | 0 |
-| last720d | 2024-12-16 | 39 | 764 | 154 | 414 | 348 | 3214 |
+| 30d | 2026-11-08 | 1 | 45 | 7 | 12 | 13 | 201 |
+| last60d | 2026-10-09 | 4 | 82 | 13 | 25 | 27 | 385 |
+| 90d | 2026-09-09 | 6 | 133 | 28 | 35 | 37 | 613 |
+| last180d | 2026-06-11 | 11 | 259 | 63 | 70 | 91 | 1233 |
+| 360d | 2025-12-13 | 20 | 430 | 124 | 173 | 192 | 1612 |
+| last720d | 2024-12-18 | 39 | 763 | 155 | 415 | 346 | 3214 |
 
 ## Release assets
 
@@ -83,24 +83,6 @@ Lowest-scoring checks:
 | [lazygit_0.67.0_windows_arm64.zip](https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_windows_arm64.zip) | 6.6 MiB | `native/win/arm64` |
 | [lazygit_0.67.0_windows_x86_64.zip](https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_windows_x86_64.zip) | 7.4 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **138** distros on [repology.org](https://repology.org/project/lazygit). **24** are ✅ on the latest upstream release, **65** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.57.0` | ⚠️ outdated |
-| Debian 14 | `0.57.0` | ⚠️ outdated |
-| Debian 13 | `0.50.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.57.0` | ⚠️ outdated |
-| Arch | `0.67.0` | ✅ latest |
-| Homebrew | `0.67.0` | ✅ latest |
-| Fedora rawhide | `0.67.0` | ✅ latest |
-| Nix unstable | `0.66.3` | ⚠️ outdated |
-| Void | `0.67.0` | ✅ latest |
-| Alpine edge | `0.67.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.66.3` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for lazygit lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lazygit` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -110,4 +92,4 @@ Install metadata for lazygit lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:42:14Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:22:42Z._
