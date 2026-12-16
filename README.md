@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.68.0` (2026-12-12)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-16
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 84,456 · **Forks**: 3,265 · **Open issues**: 2,793 · **Contributors**: 358
+- **Stars**: 84,468 · **Forks**: 3,268 · **Open issues**: 2,795 · **Contributors**: 358
 
 ## Totals (cumulative)
 
-- **Releases**: 194 · **Merged PRs**: 2241 · **Open PRs**: 187 · **Closed issues**: 1924 · **Open issues**: 869 · **Commits**: 9336
+- **Releases**: 194 · **Merged PRs**: 2242 · **Open PRs**: 191 · **Closed issues**: 1924 · **Open issues**: 871 · **Commits**: 9338
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 74 | 8 | 16 | 12 | 352 |
-| last60d | 2026-10-16 | 4 | 110 | 14 | 26 | 26 | 545 |
-| 90d | 2026-09-16 | 6 | 175 | 30 | 43 | 34 | 740 |
-| last180d | 2026-06-18 | 12 | 298 | 60 | 77 | 86 | 1397 |
-| 360d | 2025-12-20 | 21 | 471 | 125 | 176 | 187 | 1778 |
-| last720d | 2024-12-25 | 40 | 806 | 156 | 420 | 344 | 3408 |
+| 30d | 2026-11-16 | 2 | 75 | 12 | 16 | 14 | 353 |
+| last60d | 2026-10-17 | 3 | 109 | 18 | 26 | 28 | 546 |
+| 90d | 2026-09-17 | 6 | 176 | 34 | 43 | 36 | 741 |
+| last180d | 2026-06-19 | 12 | 298 | 65 | 77 | 88 | 1398 |
+| 360d | 2025-12-21 | 21 | 471 | 130 | 176 | 189 | 1779 |
+| last720d | 2024-12-26 | 40 | 807 | 161 | 420 | 346 | 3410 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for lazygit lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:51:29Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:54:40Z._
