@@ -14,14 +14,14 @@ x install lazygit
 
 ## 代码洞察
 
-合计: **527,056** 行代码（覆盖前 5 种语言、共 **2703** 个文件）。
+合计: **528,199** 行代码（覆盖前 5 种语言、共 **2704** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 503,267 | 63,402 | 59,417 | 2617 |
-| Json | 14,538 | 0 | 0 | 13 |
+| Go | 503,316 | 63,406 | 59,425 | 2617 |
+| Json | 15,617 | 0 | 0 | 14 |
 | AssemblyGAS | 6,516 | 362 | 1,723 | 40 |
-| Sh | 1,882 | 322 | 240 | 28 |
+| Sh | 1,885 | 324 | 241 | 28 |
 | Makefile | 192 | 11 | 58 | 5 |
 
 ## OpenSSF Scorecard 评分
@@ -41,47 +41,47 @@ x install lazygit
 
 ## 发布
 
-- **最新版本**: `v0.68.0` (2026-12-12)
-- **最近提交**: 2026-12-24
+- **最新版本**: `v0.69.0` (2026-12-25)
+- **最近提交**: 2026-12-25
 - **Release 含资产**: 14 个
 
 ## 流行度
 
-- **Star**: 84,683 · **Fork**: 3,256 · **开放 issue**: 2,804 · **贡献者**: 358
+- **Star**: 84,704 · **Fork**: 3,260 · **开放 issue**: 2,805 · **贡献者**: 358
 
 ## 累计统计
 
-- **发布数**: 194 · **已合并 PR**: 2291 · **开放 PR**: 185 · **已关闭 issue**: 1937 · **开放 issue**: 867 · **提交数**: 9621
+- **发布数**: 195 · **已合并 PR**: 2293 · **开放 PR**: 186 · **已关闭 issue**: 1938 · **开放 issue**: 867 · **提交数**: 9638
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 118 | 9 | 16 | 12 | 532 |
-| last60d | 2026-10-26 | 3 | 156 | 17 | 28 | 28 | 780 |
-| 90d | 2026-09-26 | 6 | 198 | 27 | 43 | 36 | 904 |
-| last180d | 2026-06-28 | 12 | 341 | 61 | 81 | 88 | 1608 |
-| 360d | 2025-12-30 | 21 | 515 | 124 | 182 | 187 | 2013 |
-| last720d | 2025-01-04 | 40 | 842 | 155 | 424 | 345 | 3645 |
+| 30d | 2026-11-26 | 3 | 120 | 10 | 17 | 12 | 547 |
+| last60d | 2026-10-27 | 4 | 158 | 18 | 29 | 25 | 795 |
+| 90d | 2026-09-27 | 7 | 195 | 27 | 43 | 35 | 919 |
+| last180d | 2026-06-29 | 13 | 343 | 62 | 81 | 87 | 1623 |
+| 360d | 2025-12-31 | 22 | 517 | 125 | 183 | 187 | 2028 |
+| last720d | 2025-01-05 | 41 | 843 | 156 | 425 | 345 | 3659 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/checksums.txt) | 1.3 KiB | `other` |
-| [lazygit_0.68.0_darwin_arm64.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_arm64.tar.gz) | 7.1 MiB | `native/darwin/arm64` |
-| [lazygit_0.68.0_darwin_x86_64.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_x86_64.tar.gz) | 7.7 MiB | `native/darwin/x64` |
-| [lazygit_0.68.0_freebsd_32-bit.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_freebsd_32-bit.tar.gz) | 7.2 MiB | `native/unknown` |
-| [lazygit_0.68.0_freebsd_arm64.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_freebsd_arm64.tar.gz) | 6.8 MiB | `native/linux/arm64` |
-| [lazygit_0.68.0_freebsd_armv6.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_freebsd_armv6.tar.gz) | 7.2 MiB | `native/linux/arm` |
-| [lazygit_0.68.0_freebsd_x86_64.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_freebsd_x86_64.tar.gz) | 7.5 MiB | `native/linux/x64` |
-| [lazygit_0.68.0_linux_32-bit.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_32-bit.tar.gz) | 7.2 MiB | `native/unknown` |
-| [lazygit_0.68.0_linux_arm64.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_arm64.tar.gz) | 6.8 MiB | `native/linux/arm64` |
-| [lazygit_0.68.0_linux_armv6.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_armv6.tar.gz) | 7.2 MiB | `native/linux/arm` |
-| [lazygit_0.68.0_linux_x86_64.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_x86_64.tar.gz) | 7.6 MiB | `native/linux/x64` |
-| [lazygit_0.68.0_windows_32-bit.zip](https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_32-bit.zip) | 7.5 MiB | `native/win/x64` |
-| [lazygit_0.68.0_windows_arm64.zip](https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_arm64.zip) | 6.9 MiB | `native/win/arm64` |
-| [lazygit_0.68.0_windows_x86_64.zip](https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_x86_64.zip) | 7.8 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/checksums.txt) | 1.3 KiB | `other` |
+| [lazygit_0.69.0_darwin_arm64.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_darwin_arm64.tar.gz) | 7.4 MiB | `native/darwin/arm64` |
+| [lazygit_0.69.0_darwin_x86_64.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_darwin_x86_64.tar.gz) | 8.0 MiB | `native/darwin/x64` |
+| [lazygit_0.69.0_freebsd_32-bit.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_freebsd_32-bit.tar.gz) | 7.5 MiB | `native/unknown` |
+| [lazygit_0.69.0_freebsd_arm64.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_freebsd_arm64.tar.gz) | 7.1 MiB | `native/linux/arm64` |
+| [lazygit_0.69.0_freebsd_armv6.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_freebsd_armv6.tar.gz) | 7.4 MiB | `native/linux/arm` |
+| [lazygit_0.69.0_freebsd_x86_64.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_freebsd_x86_64.tar.gz) | 7.8 MiB | `native/linux/x64` |
+| [lazygit_0.69.0_linux_32-bit.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_32-bit.tar.gz) | 7.5 MiB | `native/unknown` |
+| [lazygit_0.69.0_linux_arm64.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_arm64.tar.gz) | 7.1 MiB | `native/linux/arm64` |
+| [lazygit_0.69.0_linux_armv6.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_armv6.tar.gz) | 7.5 MiB | `native/linux/arm` |
+| [lazygit_0.69.0_linux_x86_64.tar.gz](https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_x86_64.tar.gz) | 7.9 MiB | `native/linux/x64` |
+| [lazygit_0.69.0_windows_32-bit.zip](https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_windows_32-bit.zip) | 7.8 MiB | `native/win/x64` |
+| [lazygit_0.69.0_windows_arm64.zip](https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_windows_arm64.zip) | 7.2 MiB | `native/win/arm64` |
+| [lazygit_0.69.0_windows_x86_64.zip](https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_windows_x86_64.zip) | 8.1 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -92,4 +92,4 @@ lazygit 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T06:52:12Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:32:24Z._
