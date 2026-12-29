@@ -1,121 +1,48 @@
-- repo: wakemeops
-  subrepo: dev
-  binname: lazygit
-  visiblename: lazygit
-  version: 0.51.1
-  origversion: 0.51.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: dev
-  binname: lazygit
+- repo: parrot
+  subrepo: parrot/main
+  srcname: lazygit
+  binnames:
+    - lazygit
   visiblename: lazygit
   version: 0.50.0
-  origversion: 0.50.0-1~ops2deb
-  status: legacy
+  origversion: 0.50.0+ds1-1
+  status: outdated
   maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: dev
-  binname: lazygit
+    - team+pkg-go@tracker.debian.org
+    - jmkim@debian.org
+    - weepingclown@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: lazygit
+  binnames:
+    - lazygit
   visiblename: lazygit
-  version: 0.49.0
-  origversion: 0.49.0-1~ops2deb
-  status: legacy
+  version: 0.50.0
+  origversion: 0.50.0+ds1-1
+  status: outdated
   maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: dev
-  binname: lazygit
-  visiblename: lazygit
-  version: 0.48.0
-  origversion: 0.48.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: dev
-  binname: lazygit
-  visiblename: lazygit
-  version: 0.46.0
-  origversion: 0.46.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: termux
+    - team+pkg-go@tracker.debian.org
+    - jmkim@debian.org
+    - weepingclown@debian.org
+  categories:
+    - misc
+- repo: manjaro_stable
+  subrepo: extra
   srcname: lazygit
   binname: lazygit
   visiblename: lazygit
-  version: 0.67.0
-  origversion: null
-  status: newest
-  summary: Simple terminal UI for git commands
-  maintainers:
-    - kcubeterm@github
-- repo: wakemeops
-  subrepo: dev
-  binname: lazygit
-  visiblename: lazygit
-  version: 0.54.1
-  origversion: 0.54.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: dev
-  binname: lazygit
-  visiblename: lazygit
-  version: 0.54.0
-  origversion: 0.54.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: artix
-  subrepo: galaxy
-  srcname: lazygit
-  binname: lazygit
-  visiblename: lazygit
-  version: 0.66.3
-  origversion: 0.66.3-1
+  version: 0.68.0
+  origversion: 0.68.0-1
   status: outdated
   summary: Simple terminal UI for git commands
-  licenses:
-    - MIT
-- repo: wakemeops
-  subrepo: dev
-  binname: lazygit
-  visiblename: lazygit
-  version: 0.53.0
-  origversion: 0.53.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: dev
-  binname: lazygit
-  visiblename: lazygit
-  version: 0.52.0
-  origversion: 0.52.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: aur
-  srcname: lazygit-git
-  binname: lazygit-git
-  visiblename: lazygit-git
-  version: 0.38.2.r89.ec5075104
-  origversion: 0.38.2.r89.ec5075104-1
-  status: rolling
-  summary: A simple terminal UI for git commands
-  maintainers:
-    - fuero@aur
   licenses:
     - MIT
 - repo: aerynos
   srcname: lazygit
   visiblename: lazygit
-  version: 0.67.0
+  version: 0.69.0
   origversion: null
   status: newest
   summary: A simple terminal UI for git commands
@@ -336,7 +263,7 @@
   visiblename: lazygit
   version: 0.67.0
   origversion: 0.67.0-r0
-  status: newest
+  status: outdated
   summary: Simple terminal UI for git commands
   maintainers:
     - thomas@tuxpeople.org
@@ -349,7 +276,7 @@
   visiblename: lazygit-doc
   version: 0.67.0
   origversion: 0.67.0-r0
-  status: newest
+  status: outdated
   summary: Simple terminal UI for git commands (documentation)
   maintainers:
     - thomas@tuxpeople.org
@@ -377,9 +304,9 @@
     - lazygit
     - lazygit-debuginfo
   visiblename: lazygit
-  version: 0.67.0
-  origversion: 0.67.0-alt1
-  status: newest
+  version: 0.68.0
+  origversion: 0.68.0-alt1
+  status: outdated
   summary: Simple terminal UI for git commands
   maintainers:
     - turbid@altlinux.org
@@ -391,8 +318,8 @@
   srcname: app-vcs/lazygit
   binname: lazygit
   visiblename: lazygit
-  version: 0.66.2
-  origversion: 0.66.2-1
+  version: 0.68.0
+  origversion: null
   status: outdated
   summary: Simple terminal UI for git commands
   maintainers:
@@ -404,9 +331,32 @@
   srcname: lazygit
   binname: lazygit
   visiblename: lazygit
-  version: 0.67.0
-  origversion: 0.67.0-1
+  version: 0.69.0
+  origversion: 0.69.0-1
   status: newest
+  summary: Simple terminal UI for git commands
+  licenses:
+    - MIT
+- repo: aur
+  srcname: lazygit-git
+  binname: lazygit-git
+  visiblename: lazygit-git
+  version: 0.38.2.r89.ec5075104
+  origversion: 0.38.2.r89.ec5075104-1
+  status: rolling
+  summary: A simple terminal UI for git commands
+  maintainers:
+    - fuero@aur
+  licenses:
+    - MIT
+- repo: artix
+  subrepo: galaxy
+  srcname: lazygit
+  binname: lazygit
+  visiblename: lazygit
+  version: 0.68.0
+  origversion: 0.68.0-1
+  status: outdated
   summary: Simple terminal UI for git commands
   licenses:
     - MIT
@@ -416,7 +366,7 @@
   binname: lazygit
   visiblename: lazygit
   version: 0.66.3
-  origversion: 0.66.3-r0
+  origversion: 0.66.3-r1
   status: outdated
   summary: Terminal UI for git commands
   licenses:
@@ -427,7 +377,7 @@
   binname: lazygit-doc
   visiblename: lazygit-doc
   version: 0.66.3
-  origversion: 0.66.3-r0
+  origversion: 0.66.3-r1
   status: outdated
   summary: Terminal UI for git commands (documentation)
   licenses:
@@ -442,9 +392,9 @@
 - repo: chromebrew
   srcname: lazygit
   visiblename: lazygit
-  version: 0.66.3
+  version: 0.69.0
   origversion: null
-  status: outdated
+  status: newest
   summary: A simple terminal UI for git commands
   licenses:
     - MIT
@@ -484,24 +434,9 @@
   binnames:
     - lazygit
   visiblename: lazygit
-  version: 0.57.0
-  origversion: 0.57.0+ds1-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - jmkim@debian.org
-    - weepingclown@debian.org
-  categories:
-    - misc
-- repo: debian_experimental
-  subrepo: experimental/main
-  srcname: lazygit
-  binnames:
-    - lazygit
-  visiblename: lazygit
-  version: 0.66.2
-  origversion: 0.66.2+ds1-1
-  status: outdated
+  version: 0.69.0
+  origversion: 0.69.0+ds1-1
+  status: newest
   maintainers:
     - team+pkg-go@tracker.debian.org
     - jmkim@debian.org
@@ -514,9 +449,9 @@
   binnames:
     - lazygit
   visiblename: lazygit
-  version: 0.57.0
-  origversion: 0.57.0+ds1-1
-  status: outdated
+  version: 0.69.0
+  origversion: 0.69.0+ds1-1
+  status: newest
   maintainers:
     - team+pkg-go@tracker.debian.org
     - jmkim@debian.org
@@ -547,8 +482,8 @@
     - lazygit-debuginfo
     - lazygit-debugsource
   visiblename: lazygit
-  version: 0.66.3
-  origversion: 0.66.3-1.fc44
+  version: 0.67.0
+  origversion: 0.67.0-1.fc44
   status: outdated
   summary: Simple terminal UI for git commands
   licenses:
@@ -563,8 +498,8 @@
     - lazygit-debuginfo
     - lazygit-debugsource
   visiblename: lazygit
-  version: 0.66.3
-  origversion: 0.66.3-1.fc45
+  version: 0.67.0
+  origversion: 0.67.0-1.fc45
   status: outdated
   summary: Simple terminal UI for git commands
   licenses:
@@ -579,9 +514,9 @@
     - lazygit-debuginfo
     - lazygit-debugsource
   visiblename: lazygit
-  version: 0.67.0
-  origversion: 0.67.0-1.fc46
-  status: newest
+  version: 0.68.0
+  origversion: 0.68.0-1.fc46
+  status: outdated
   summary: Simple terminal UI for git commands
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND Unlicense
@@ -591,7 +526,7 @@
   srcname: devel/lazygit
   binname: lazygit
   visiblename: devel/lazygit
-  version: 0.66.4
+  version: 0.68.0
   origversion: null
   status: outdated
   summary: Simple terminal UI for git commands
@@ -599,28 +534,24 @@
     - meta@freebsd.org
   categories:
     - devel
-- repo: gentoo_ovl_guru
-  srcname: dev-vcs/lazygit
-  visiblename: dev-vcs/lazygit
-  version: 0.66.2
-  origversion: 0.66.2-r1
-  status: legacy
+- repo: nix_stable_24_05
+  srcname: lazygit
+  visiblename: lazygit
+  version: 0.42.0
+  origversion: null
+  status: outdated
   summary: Simple terminal UI for git commands
   maintainers:
-    - torokhov-s-a@yandex.ru
+    - brightone@protonmail.com
+    - eduardo@eduardoquiros.com
+    - paveloom@riseup.net
+    - nix@starsep.com
   licenses:
     - MIT
-    - Apache-2.0
-    - BSD-2
-    - BSD
-    - ISC
-    - Unlicense
-  categories:
-    - dev-vcs
 - repo: gentoo_ovl_guru
   srcname: dev-vcs/lazygit
   visiblename: dev-vcs/lazygit
-  version: 0.67.0
+  version: 0.69.0
   origversion: null
   status: newest
   summary: Simple terminal UI for git commands
@@ -656,8 +587,26 @@
 - repo: gentoo_ovl_guru
   srcname: dev-vcs/lazygit
   visiblename: dev-vcs/lazygit
-  version: 0.66.3
-  origversion: null
+  version: 0.68.0
+  origversion: 0.68.0-r1
+  status: legacy
+  summary: Simple terminal UI for git commands
+  maintainers:
+    - torokhov-s-a@yandex.ru
+  licenses:
+    - MIT
+    - Apache-2.0
+    - BSD-2
+    - BSD
+    - ISC
+    - Unlicense
+  categories:
+    - dev-vcs
+- repo: gentoo_ovl_guru
+  srcname: dev-vcs/lazygit
+  visiblename: dev-vcs/lazygit
+  version: 0.67.0
+  origversion: 0.67.0-r1
   status: legacy
   summary: Simple terminal UI for git commands
   maintainers:
@@ -674,7 +623,7 @@
 - repo: homebrew
   srcname: lazygit
   visiblename: lazygit
-  version: 0.67.0
+  version: 0.69.0
   origversion: null
   status: newest
   summary: Simple terminal UI for git commands
@@ -840,43 +789,43 @@
 - repo: liguros_develop
   srcname: dev-vcs/lazygit
   visiblename: dev-vcs/lazygit
-  version: 0.66.2
-  origversion: 0.66.2-r1
-  status: legacy
-  summary: Simple terminal UI for git commands
-  maintainers:
-    - torokhov-s-a@yandex.ru
-  licenses:
-    - MIT
-    - Apache-2.0
-    - BSD-2
-    - BSD
-    - ISC
-    - Unlicense
-  categories:
-    - dev-vcs
-- repo: liguros_develop
-  srcname: dev-vcs/lazygit
-  visiblename: dev-vcs/lazygit
-  version: 0.66.3
-  origversion: null
-  status: legacy
-  summary: Simple terminal UI for git commands
-  maintainers:
-    - torokhov-s-a@yandex.ru
-  licenses:
-    - MIT
-    - Apache-2.0
-    - BSD-2
-    - BSD
-    - ISC
-    - Unlicense
-  categories:
-    - dev-vcs
-- repo: liguros_develop
-  srcname: dev-vcs/lazygit
-  visiblename: dev-vcs/lazygit
   version: 0.67.0
+  origversion: 0.67.0-r1
+  status: legacy
+  summary: Simple terminal UI for git commands
+  maintainers:
+    - torokhov-s-a@yandex.ru
+  licenses:
+    - MIT
+    - Apache-2.0
+    - BSD-2
+    - BSD
+    - ISC
+    - Unlicense
+  categories:
+    - dev-vcs
+- repo: liguros_develop
+  srcname: dev-vcs/lazygit
+  visiblename: dev-vcs/lazygit
+  version: 0.68.0
+  origversion: 0.68.0-r1
+  status: legacy
+  summary: Simple terminal UI for git commands
+  maintainers:
+    - torokhov-s-a@yandex.ru
+  licenses:
+    - MIT
+    - Apache-2.0
+    - BSD-2
+    - BSD
+    - ISC
+    - Unlicense
+  categories:
+    - dev-vcs
+- repo: liguros_develop
+  srcname: dev-vcs/lazygit
+  visiblename: dev-vcs/lazygit
+  version: 0.69.0
   origversion: null
   status: newest
   summary: Simple terminal UI for git commands
@@ -895,7 +844,7 @@
   srcname: devel/lazygit
   binname: lazygit
   visiblename: lazygit
-  version: 0.67.0
+  version: 0.69.0
   origversion: null
   status: newest
   summary: A simple terminal UI for git commands, written in Go
@@ -905,24 +854,13 @@
     - MIT
   categories:
     - devel
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: lazygit
-  binname: lazygit
-  visiblename: lazygit
-  version: 0.66.3
-  origversion: 0.66.3-1
-  status: outdated
-  summary: Simple terminal UI for git commands
-  licenses:
-    - MIT
 - repo: manjaro_testing
   subrepo: extra
   srcname: lazygit
   binname: lazygit
   visiblename: lazygit
-  version: 0.66.3
-  origversion: 0.66.3-1
+  version: 0.68.0
+  origversion: 0.68.0-1
   status: outdated
   summary: Simple terminal UI for git commands
   licenses:
@@ -932,8 +870,8 @@
   srcname: lazygit
   binname: lazygit
   visiblename: lazygit
-  version: 0.67.0
-  origversion: 0.67.0-1
+  version: 0.69.0
+  origversion: 0.69.0-1
   status: newest
   summary: Simple terminal UI for git commands
   licenses:
@@ -942,9 +880,9 @@
   srcname: mingw-w64-lazygit
   binname: mingw-w64-clang-x86_64-lazygit
   visiblename: mingw-w64-clang-x86_64-lazygit
-  version: 0.67.0
-  origversion: 0.67.0-1
-  status: newest
+  version: 0.68.0
+  origversion: 0.68.0-1
+  status: outdated
   summary: Simple terminal UI for git commands (mingw-w64)
   licenses:
     - spdx:MIT
@@ -952,9 +890,9 @@
   srcname: mingw-w64-lazygit
   binname: mingw-w64-clang-aarch64-lazygit
   visiblename: mingw-w64-clang-aarch64-lazygit
-  version: 0.67.0
-  origversion: 0.67.0-1
-  status: newest
+  version: 0.68.0
+  origversion: 0.68.0-1
+  status: outdated
   summary: Simple terminal UI for git commands (mingw-w64)
   licenses:
     - spdx:MIT
@@ -962,26 +900,12 @@
   srcname: mingw-w64-lazygit
   binname: mingw-w64-ucrt-x86_64-lazygit
   visiblename: mingw-w64-ucrt-x86_64-lazygit
-  version: 0.67.0
-  origversion: 0.67.0-1
-  status: newest
+  version: 0.68.0
+  origversion: 0.68.0-1
+  status: outdated
   summary: Simple terminal UI for git commands (mingw-w64)
   licenses:
     - spdx:MIT
-- repo: nix_stable_24_05
-  srcname: lazygit
-  visiblename: lazygit
-  version: 0.42.0
-  origversion: null
-  status: outdated
-  summary: Simple terminal UI for git commands
-  maintainers:
-    - brightone@protonmail.com
-    - eduardo@eduardoquiros.com
-    - paveloom@riseup.net
-    - nix@starsep.com
-  licenses:
-    - MIT
 - repo: nix_stable_24_11
   srcname: lazygit
   visiblename: lazygit
@@ -1060,7 +984,7 @@
 - repo: nix_unstable
   srcname: lazygit
   visiblename: lazygit
-  version: 0.66.3
+  version: 0.68.0
   origversion: null
   status: outdated
   summary: Simple terminal UI for git commands
@@ -1140,8 +1064,8 @@
     - lazygit-debuginfo
     - lazygit-debugsource
   visiblename: lazygit
-  version: 0.66.3
-  origversion: 0.66.3-1.1
+  version: 0.68.0
+  origversion: 0.68.0-1.1
   status: outdated
   summary: Simple terminal UI for git commands
   licenses:
@@ -1152,43 +1076,13 @@
   srcname: lazygit
   binname: lazygit
   visiblename: lazygit
-  version: 0.63.0
-  origversion: 0.63.0-1
+  version: 0.67.0
+  origversion: 0.67.0-1
   status: outdated
   summary: simple terminal UI for git commands
   maintainers:
     - thomas@9bitbyte.com
     - raik199x@mail.ru
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: lazygit
-  binnames:
-    - lazygit
-  visiblename: lazygit
-  version: 0.50.0
-  origversion: 0.50.0+ds1-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - jmkim@debian.org
-    - weepingclown@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: lazygit
-  binnames:
-    - lazygit
-  visiblename: lazygit
-  version: 0.50.0
-  origversion: 0.50.0+ds1-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - jmkim@debian.org
-    - weepingclown@debian.org
-  categories:
-    - misc
 - repo: pkgsrc_2026_2
   srcname: devel/lazygit
   binname: lazygit
@@ -1206,7 +1100,7 @@
   binname: lazygit
   visiblename: devel/lazygit
   version: 0.65.0
-  origversion: 0.65.0nb2
+  origversion: 0.65.0nb3
   status: outdated
   summary: Simple terminal UI for git commands
   maintainers:
@@ -1217,7 +1111,7 @@
   srcname: devel/lazygit
   binname: lazygit
   visiblename: devel/lazygit
-  version: 0.67.0
+  version: 0.69.0
   origversion: null
   status: newest
   summary: Simple terminal UI for git commands
@@ -1302,8 +1196,8 @@
     - lazygit-debuginfo
     - lazygit-debugsource
   visiblename: lazygit
-  version: 0.64.1
-  origversion: 0.64.1-1
+  version: 0.67.0
+  origversion: 0.67.0-1
   status: outdated
   summary: Simple terminal UI for git commands
   maintainers:
@@ -1316,7 +1210,7 @@
   subrepo: extras
   binname: lazygit
   visiblename: lazygit
-  version: 0.67.0
+  version: 0.69.0
   origversion: null
   status: newest
   licenses:
@@ -1324,9 +1218,9 @@
 - repo: slackbuilds
   srcname: development/lazygit
   visiblename: development/lazygit
-  version: 0.67.0
+  version: 0.68.0
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - meyerwork22@gmail.com
   categories:
@@ -1335,7 +1229,7 @@
   srcname: lazygit
   binname: lazygit
   visiblename: lazygit
-  version: 0.67.0
+  version: 0.69.0
   origversion: null
   status: newest
   summary: A simple terminal UI for git commands, written in Go with the gocui library.
@@ -1349,7 +1243,7 @@
   srcname: lazygit
   binname: lazygit-dbginfo
   visiblename: lazygit-dbginfo
-  version: 0.67.0
+  version: 0.69.0
   origversion: null
   status: newest
   summary: Debug symbols for lazygit
@@ -1362,7 +1256,7 @@
 - repo: spack
   srcname: lazygit
   visiblename: lazygit
-  version: 0.63.1
+  version: 0.68.0
   origversion: null
   status: outdated
   maintainers:
@@ -1375,7 +1269,7 @@
   srcname: bin/lazygit/unwrap
   binname: bin/lazygit
   visiblename: bin/lazygit
-  version: 0.67.0
+  version: 0.69.0
   origversion: null
   status: newest
   maintainers:
@@ -1386,7 +1280,7 @@
   srcname: bin/lazygit/unwrap
   binname: bin/lazygit
   visiblename: bin/lazygit
-  version: 0.67.0
+  version: 0.69.0
   origversion: null
   status: newest
   maintainers:
@@ -1396,9 +1290,9 @@
 - repo: t2
   srcname: lazygit
   visiblename: lazygit
-  version: 0.67.0
+  version: 0.68.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Simple terminal UI for git commands
   maintainers:
     - rene@exactco.de
@@ -1406,6 +1300,16 @@
     - MIT
   categories:
     - extra/base
+- repo: termux
+  srcname: lazygit
+  binname: lazygit
+  visiblename: lazygit
+  version: 0.69.0
+  origversion: null
+  status: newest
+  summary: Simple terminal UI for git commands
+  maintainers:
+    - kcubeterm@github
 - repo: ubuntu_25_10
   subrepo: questing/universe
   srcname: lazygit
@@ -1466,13 +1370,40 @@
     - weepingclown@debian.org
   categories:
     - universe/misc
+- repo: ubuntu_27_04_proposed
+  subrepo: tenacious-proposed/universe
+  srcname: lazygit
+  binnames:
+    - lazygit
+  visiblename: lazygit
+  version: 0.69.0
+  origversion: 0.69.0+ds1-1
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - jmkim@debian.org
+    - weepingclown@debian.org
+  categories:
+    - universe/misc
+- repo: vaur
+  srcname: lazygit-git
+  binname: lazygit-git
+  visiblename: lazygit-git
+  version: 0.38.2.r89.ec5075104
+  origversion: 0.38.2.r89.ec5075104-1
+  status: rolling
+  summary: A simple terminal UI for git commands
+  maintainers:
+    - fuero@aur
+  licenses:
+    - MIT
 - repo: void_x86_64
   subrepo: x86_64
   srcname: lazygit
   binname: lazygit
   visiblename: lazygit
-  version: 0.67.0
-  origversion: 0.67.0_1
+  version: 0.69.0
+  origversion: 0.69.0_1
   status: newest
   summary: Simple terminal UI for git commands
   maintainers:
@@ -1483,9 +1414,36 @@
   subrepo: dev
   binname: lazygit
   visiblename: lazygit
+  version: 0.69.0
+  origversion: 0.69.0-1~ops2deb
+  status: newest
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: dev
+  binname: lazygit
+  visiblename: lazygit
+  version: 0.68.0
+  origversion: 0.68.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: dev
+  binname: lazygit
+  visiblename: lazygit
+  version: 0.67.0
+  origversion: 0.67.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: dev
+  binname: lazygit
+  visiblename: lazygit
   version: 0.66.3
   origversion: 0.66.3-1~ops2deb
-  status: outdated
+  status: legacy
   maintainers:
     - ops2deb@upciti.com
 - repo: wakemeops
@@ -1683,6 +1641,87 @@
   visiblename: lazygit
   version: 0.54.2
   origversion: 0.54.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: dev
+  binname: lazygit
+  visiblename: lazygit
+  version: 0.54.1
+  origversion: 0.54.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: dev
+  binname: lazygit
+  visiblename: lazygit
+  version: 0.54.0
+  origversion: 0.54.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: dev
+  binname: lazygit
+  visiblename: lazygit
+  version: 0.53.0
+  origversion: 0.53.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: dev
+  binname: lazygit
+  visiblename: lazygit
+  version: 0.52.0
+  origversion: 0.52.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: dev
+  binname: lazygit
+  visiblename: lazygit
+  version: 0.51.1
+  origversion: 0.51.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: dev
+  binname: lazygit
+  visiblename: lazygit
+  version: 0.50.0
+  origversion: 0.50.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: dev
+  binname: lazygit
+  visiblename: lazygit
+  version: 0.49.0
+  origversion: 0.49.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: dev
+  binname: lazygit
+  visiblename: lazygit
+  version: 0.48.0
+  origversion: 0.48.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: dev
+  binname: lazygit
+  visiblename: lazygit
+  version: 0.46.0
+  origversion: 0.46.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
