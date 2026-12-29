@@ -47,7 +47,7 @@ x install lazygit
 
 ## 流行度
 
-- **Star**: 84,760 · **Fork**: 3,260 · **开放 issue**: 2,811 · **贡献者**: 358
+- **Star**: 84,792 · **Fork**: 3,262 · **开放 issue**: 2,811 · **贡献者**: 358
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install lazygit
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 3 | 122 | 10 | 20 | 12 | 445 |
-| last60d | 2026-10-29 | 4 | 160 | 17 | 33 | 25 | 755 |
-| 90d | 2026-09-29 | 7 | 196 | 26 | 47 | 36 | 919 |
-| last180d | 2026-07-01 | 13 | 338 | 61 | 85 | 87 | 1532 |
-| 360d | 2026-01-02 | 22 | 517 | 125 | 188 | 186 | 2027 |
-| last720d | 2025-01-07 | 41 | 846 | 156 | 427 | 346 | 3671 |
+| 30d | 2026-11-29 | 3 | 119 | 10 | 20 | 12 | 445 |
+| last60d | 2026-10-30 | 4 | 159 | 16 | 33 | 25 | 755 |
+| 90d | 2026-09-30 | 7 | 195 | 24 | 47 | 36 | 919 |
+| last180d | 2026-07-02 | 13 | 333 | 61 | 85 | 86 | 1532 |
+| 360d | 2026-01-03 | 22 | 513 | 125 | 186 | 185 | 2027 |
+| last720d | 2025-01-08 | 41 | 845 | 156 | 427 | 346 | 3664 |
 
 ## Release 资产
 
@@ -83,6 +83,24 @@ x install lazygit
 | [lazygit_0.69.0_windows_arm64.zip](https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_windows_arm64.zip) | 7.2 MiB | `native/win/arm64` |
 | [lazygit_0.69.0_windows_x86_64.zip](https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_windows_x86_64.zip) | 8.1 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/lazygit) 上共有 **142** 个发行版报告此项目。**20** 个 ✅ 已是最新上游版本，**69** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.69.0` | ✅ latest |
+| Debian 14 | `0.57.0` | ⚠️ outdated |
+| Debian 13 | `0.50.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.57.0` | ⚠️ outdated |
+| Arch | `0.69.0` | ✅ latest |
+| Homebrew | `0.69.0` | ✅ latest |
+| Fedora rawhide | `0.68.0` | ⚠️ outdated |
+| Nix unstable | `0.68.0` | ⚠️ outdated |
+| Void | `0.69.0` | ✅ latest |
+| Alpine edge | `0.67.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.68.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 lazygit 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `lazygit` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -92,4 +110,4 @@ lazygit 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T07:19:40Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:45:59Z._
