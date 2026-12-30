@@ -14,11 +14,11 @@ x install lazygit
 
 ## 代码洞察
 
-合计: **528,263** 行代码（覆盖前 5 种语言、共 **2705** 个文件）。
+合计: **528,778** 行代码（覆盖前 5 种语言、共 **2710** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 503,380 | 63,414 | 59,440 | 2618 |
+| Go | 503,895 | 63,445 | 59,488 | 2623 |
 | Json | 15,617 | 0 | 0 | 14 |
 | AssemblyGAS | 6,516 | 362 | 1,723 | 40 |
 | Sh | 1,885 | 324 | 241 | 28 |
@@ -42,27 +42,27 @@ x install lazygit
 ## 发布
 
 - **最新版本**: `v0.69.0` (2026-12-25)
-- **最近提交**: 2026-12-27
+- **最近提交**: 2026-12-29
 - **Release 含资产**: 14 个
 
 ## 流行度
 
-- **Star**: 84,792 · **Fork**: 3,262 · **开放 issue**: 2,811 · **贡献者**: 358
+- **Star**: 84,828 · **Fork**: 3,262 · **开放 issue**: 2,813 · **贡献者**: 358
 
 ## 累计统计
 
-- **发布数**: 195 · **已合并 PR**: 2296 · **开放 PR**: 185 · **已关闭 issue**: 1943 · **开放 issue**: 868 · **提交数**: 9651
+- **发布数**: 195 · **已合并 PR**: 2298 · **开放 PR**: 192 · **已关闭 issue**: 1943 · **开放 issue**: 870 · **提交数**: 9663
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 3 | 119 | 10 | 20 | 12 | 445 |
-| last60d | 2026-10-30 | 4 | 159 | 16 | 33 | 25 | 755 |
-| 90d | 2026-09-30 | 7 | 195 | 24 | 47 | 36 | 919 |
-| last180d | 2026-07-02 | 13 | 333 | 61 | 85 | 86 | 1532 |
-| 360d | 2026-01-03 | 22 | 513 | 125 | 186 | 185 | 2027 |
-| last720d | 2025-01-08 | 41 | 845 | 156 | 427 | 346 | 3664 |
+| 30d | 2026-11-30 | 3 | 119 | 16 | 20 | 14 | 455 |
+| last60d | 2026-10-31 | 4 | 159 | 23 | 33 | 27 | 765 |
+| 90d | 2026-10-01 | 7 | 197 | 31 | 47 | 38 | 929 |
+| last180d | 2026-07-03 | 13 | 334 | 68 | 85 | 88 | 1542 |
+| 360d | 2026-01-04 | 21 | 515 | 132 | 185 | 186 | 2037 |
+| last720d | 2025-01-09 | 41 | 845 | 163 | 427 | 348 | 3676 |
 
 ## Release 资产
 
@@ -83,24 +83,6 @@ x install lazygit
 | [lazygit_0.69.0_windows_arm64.zip](https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_windows_arm64.zip) | 7.2 MiB | `native/win/arm64` |
 | [lazygit_0.69.0_windows_x86_64.zip](https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_windows_x86_64.zip) | 8.1 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/lazygit) 上共有 **142** 个发行版报告此项目。**20** 个 ✅ 已是最新上游版本，**69** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.69.0` | ✅ latest |
-| Debian 14 | `0.57.0` | ⚠️ outdated |
-| Debian 13 | `0.50.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.57.0` | ⚠️ outdated |
-| Arch | `0.69.0` | ✅ latest |
-| Homebrew | `0.69.0` | ✅ latest |
-| Fedora rawhide | `0.68.0` | ⚠️ outdated |
-| Nix unstable | `0.68.0` | ⚠️ outdated |
-| Void | `0.69.0` | ✅ latest |
-| Alpine edge | `0.67.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.68.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 lazygit 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `lazygit` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -110,4 +92,4 @@ lazygit 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:45:59Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:06:59Z._
