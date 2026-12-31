@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 84,828 · **Forks**: 3,262 · **Open issues**: 2,813 · **Contributors**: 358
+- **Stars**: 84,876 · **Forks**: 3,262 · **Open issues**: 2,814 · **Contributors**: 358
 
 ## Totals (cumulative)
 
-- **Releases**: 195 · **Merged PRs**: 2298 · **Open PRs**: 192 · **Closed issues**: 1943 · **Open issues**: 870 · **Commits**: 9663
+- **Releases**: 195 · **Merged PRs**: 2298 · **Open PRs**: 192 · **Closed issues**: 1943 · **Open issues**: 871 · **Commits**: 9663
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 3 | 119 | 16 | 20 | 14 | 455 |
-| last60d | 2026-10-31 | 4 | 159 | 23 | 33 | 27 | 765 |
-| 90d | 2026-10-01 | 7 | 197 | 31 | 47 | 38 | 929 |
-| last180d | 2026-07-03 | 13 | 334 | 68 | 85 | 88 | 1542 |
-| 360d | 2026-01-04 | 21 | 515 | 132 | 185 | 186 | 2037 |
-| last720d | 2025-01-09 | 41 | 845 | 163 | 427 | 348 | 3676 |
+| 30d | 2026-12-01 | 3 | 117 | 16 | 20 | 14 | 455 |
+| last60d | 2026-11-01 | 4 | 159 | 23 | 33 | 28 | 765 |
+| 90d | 2026-10-02 | 7 | 197 | 30 | 47 | 39 | 929 |
+| last180d | 2026-07-04 | 13 | 331 | 68 | 85 | 89 | 1542 |
+| 360d | 2026-01-05 | 21 | 515 | 132 | 183 | 185 | 2037 |
+| last720d | 2025-01-10 | 41 | 845 | 163 | 426 | 349 | 3668 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for lazygit lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:06:58Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:13:17Z._
