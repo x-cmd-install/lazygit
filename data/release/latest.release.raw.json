@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1314,
       "digest": "sha256:ee46910c744ea233703d4d1014993c5f854711e37fa0835b15657cb06ab19790",
-      "download_count": 3083,
+      "download_count": 3769,
       "created_at": "2026-12-25T13:45:32Z",
       "updated_at": "2026-12-25T13:45:33Z",
       "browser_download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 7763947,
       "digest": "sha256:244401b25c72483ca2dba9d82d0f1bcc966d8a9447416248e40fcfda02afd71c",
-      "download_count": 16228,
+      "download_count": 19010,
       "created_at": "2026-12-25T13:45:28Z",
       "updated_at": "2026-12-25T13:45:29Z",
       "browser_download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_darwin_arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 8385906,
       "digest": "sha256:13aa1d55df4105924720168ffcde5ea59d819361854c5189d74806f9221953da",
-      "download_count": 748,
+      "download_count": 847,
       "created_at": "2026-12-25T13:45:31Z",
       "updated_at": "2026-12-25T13:45:32Z",
       "browser_download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_darwin_x86_64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 7817491,
       "digest": "sha256:82089b5a5de77cff159aadfa35364303f1e4a30e809c7825ba557bfe666c4305",
-      "download_count": 40,
+      "download_count": 47,
       "created_at": "2026-12-25T13:45:27Z",
       "updated_at": "2026-12-25T13:45:28Z",
       "browser_download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_freebsd_32-bit.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 7410119,
       "digest": "sha256:a51f87b025d3838611868e1a3561abd7e64a7cf84c4000673b227c98fa9c97ad",
-      "download_count": 37,
+      "download_count": 42,
       "created_at": "2026-12-25T13:45:31Z",
       "updated_at": "2026-12-25T13:45:33Z",
       "browser_download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_freebsd_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 7811570,
       "digest": "sha256:30df2d49f42cb3869791469521b784b24902b60bec61468c87a4a84b6fd9122f",
-      "download_count": 29,
+      "download_count": 33,
       "created_at": "2026-12-25T13:45:27Z",
       "updated_at": "2026-12-25T13:45:28Z",
       "browser_download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_freebsd_armv6.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 8208961,
       "digest": "sha256:d8f559bf86de8de507106a18dc49f79bb8f87d208e9e8b097d7acb87554f1177",
-      "download_count": 54,
+      "download_count": 59,
       "created_at": "2026-12-25T13:45:30Z",
       "updated_at": "2026-12-25T13:45:31Z",
       "browser_download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_freebsd_x86_64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 7864370,
       "digest": "sha256:b3920377a9cc2bbad766e83dfc6ba71fe4d23aefceb5c5c0fa0e85890155d53d",
-      "download_count": 98,
+      "download_count": 105,
       "created_at": "2026-12-25T13:45:28Z",
       "updated_at": "2026-12-25T13:45:29Z",
       "browser_download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_32-bit.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 7445977,
       "digest": "sha256:ab0770a6fc15f30642f0840b7fa36c50f718b153c4c1d5f81516249b8b3f6f93",
-      "download_count": 2579,
+      "download_count": 2996,
       "created_at": "2026-12-25T13:45:32Z",
       "updated_at": "2026-12-25T13:45:33Z",
       "browser_download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 7847233,
       "digest": "sha256:8210187d59fc2d6d81696d3bc4eb6f46ca2fdd62f33b34be673ab52672a5e7fc",
-      "download_count": 105,
+      "download_count": 113,
       "created_at": "2026-12-25T13:45:28Z",
       "updated_at": "2026-12-25T13:45:30Z",
       "browser_download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_armv6.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 8245905,
       "digest": "sha256:d4455e225c3bf0647175fec5469ba0bd0e356f165d6606c0ea7691d7d1f08108",
-      "download_count": 23627,
+      "download_count": 28201,
       "created_at": "2026-12-25T13:45:29Z",
       "updated_at": "2026-12-25T13:45:30Z",
       "browser_download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_x86_64.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 8208195,
       "digest": "sha256:e75d8f45d369668be6447e932b8ae19af749aa5c70c769d3c80232cc9a282caa",
-      "download_count": 144,
+      "download_count": 156,
       "created_at": "2026-12-25T13:45:27Z",
       "updated_at": "2026-12-25T13:45:27Z",
       "browser_download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_windows_32-bit.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 7560060,
       "digest": "sha256:def1d3e9604381a516a4790d644c3fe1f855241262a35836b942c70c652cc207",
-      "download_count": 130,
+      "download_count": 147,
       "created_at": "2026-12-25T13:45:31Z",
       "updated_at": "2026-12-25T13:45:32Z",
       "browser_download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_windows_arm64.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 8493176,
       "digest": "sha256:b21659ec3ce50d03a357dcf07da1404ecea6cadf98af46672d299d46c0336a96",
-      "download_count": 4284,
+      "download_count": 4680,
       "created_at": "2026-12-25T13:45:27Z",
       "updated_at": "2026-12-25T13:45:39Z",
       "browser_download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_windows_x86_64.zip"
